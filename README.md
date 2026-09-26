@@ -57,7 +57,7 @@ Computer Science undergraduate at BMS College of Engineering, Bengaluru (2024–
 - 2nd place, GDG HackGPT Hackathon
 - 2nd place, Roll Commit Ship Hackathon (GDG)
 - 1st place, Pixel Palette graphic design contest, Phase Shift 2025
-- Top 45 teams among 468 teams in Kognivera Hackathon 26'
+- Top 45 finalist among 468 teams at Kognivera Hackathon '26
 
 <img src="assets/divider.svg" alt="" width="100%">
 
