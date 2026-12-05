@@ -54,6 +54,7 @@ Computer Science undergraduate at BMS College of Engineering, Bengaluru (2024–
 
 ### Achievements
 
+- 1st place, ACM Neural Nexus Hackathon
 - 2nd place, GDG HackGPT Hackathon
 - 2nd place, Roll Commit Ship Hackathon (GDG)
 - 1st place, Pixel Palette graphic design contest, Phase Shift 2025
